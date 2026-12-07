@@ -1,0 +1,390 @@
+
+/* ========================================
+   About Page Layout
+======================================== */
+
+.about-page {
+    padding-top: 32px;
+    padding-bottom: 75px;
+}
+
+.about-page-section {
+    border-top: 1px solid var(--border);
+    padding-top: 45px;
+    margin-top: 50px;
+}
+
+
+/* ========================================
+   Personal Introduction
+======================================== */
+
+.biography-grid {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.biography-portrait {
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: #D5DCD6;
+}
+
+.biography-portrait img {
+    width: 100%;
+    height: auto;
+}
+
+.biography-content h2 {
+    color: var(--chocolate);
+    margin-bottom: 24px;
+}
+
+.biography-content p {
+    color: var(--soft-black);
+    margin-bottom: 20px;
+}
+
+.biography-content p:last-child {
+    margin-bottom: 0;
+}
+
+/* Personal philosophy emphasis */
+
+.biography-content em {
+    color: var(--chocolate);
+    font-style: italic;
+}
+
+
+/* ========================================
+   Education Timeline
+======================================== */
+
+.education-timeline {
+    position: relative;
+    margin-top: 35px;
+}
+
+/* Vertical timeline */
+
+.education-timeline::before {
+    content: "";
+    position: absolute;
+    top: 26px;
+    bottom: 26px;
+    left: 25px;
+
+    width: 2px;
+    background-color: var(--chocolate);
+}
+
+.education-item {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+
+    margin-bottom: 35px;
+}
+
+.education-item:last-child {
+    margin-bottom: 0;
+}
+
+/* Graduation cap markers */
+
+.education-marker {
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+
+    background-color: var(--chocolate);
+    color: var(--ivory);
+    font-size: 20px;
+}
+
+.education-details {
+    padding-top: 3px;
+}
+
+.education-details h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--chocolate);
+    margin-bottom: 8px;
+}
+
+.education-details .degree {
+    font-size: 16px;
+    color: var(--soft-black);
+    margin-bottom: 8px;
+}
+
+.education-status {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--smoky-slate);
+}
+
+
+/* ========================================
+   Professional and Technical Interests
+======================================== */
+
+.interests-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.interest-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 30px 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.interest-item i {
+    font-size: 36px;
+    color: var(--chocolate);
+    margin-bottom: 20px;
+}
+
+.interest-item h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--chocolate);
+}
+
+
+/* ========================================
+   Personal Motivation
+======================================== */
+
+.motivation-section h2 {
+    color: var(--chocolate);
+}
+
+.motivation-section p {
+    max-width: 950px;
+    color: var(--soft-black);
+    margin-bottom: 20px;
+}
+
+
+/* ========================================
+   About Page Buttons
+======================================== */
+
+.about-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 30px;
+}
+
+.button-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    background-color: transparent;
+    color: var(--slate-green);
+    border: 1px solid var(--slate-green);
+}
+
+.button-secondary i {
+    font-size: 19px;
+}
+
+.button-secondary:hover,
+.button-secondary:focus-visible {
+    background-color: var(--slate-green);
+    color: var(--ivory);
+}
+
+
+/* ========================================
+   Tablet Layout
+======================================== */
+
+@media (max-width: 1024px) {
+
+    .biography-grid {
+        gap: 40px;
+    }
+
+    .interests-grid {
+        gap: 15px;
+    }
+
+}
+
+
+/* ========================================
+   Mobile Layout
+======================================== */
+
+@media (max-width: 768px) {
+
+    .about-page {
+        padding-top: 25px;
+        padding-bottom: 45px;
+    }
+
+    .about-page-section {
+        padding-top: 35px;
+        margin-top: 35px;
+    }
+
+    .biography-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .biography-portrait {
+        width: 100%;
+        max-width: 380px;
+        margin: 0 auto;
+    }
+
+    .education-item {
+        gap: 18px;
+    }
+
+    .education-details h3 {
+        font-size: 18px;
+    }
+
+    .education-details .degree {
+        font-size: 15px;
+    }
+
+    .interests-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .interest-item {
+        padding: 25px 12px;
+    }
+
+    .interest-item i {
+        font-size: 32px;
+    }
+
+    .interest-item h3 {
+        font-size: 14px;
+    }
+
+}
+
+
+/* ========================================
+   Small Mobile Screens
+======================================== */
+
+@media (max-width: 400px) {
+
+    .education-marker {
+        width: 44px;
+        height: 44px;
+        font-size: 17px;
+    }
+
+    .education-timeline::before {
+        left: 21px;
+        top: 22px;
+        bottom: 22px;
+    }
+
+    .education-item {
+        gap: 14px;
+    }
+
+    .about-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .about-actions .button {
+        text-align: center;
+    }
+
+}
+
+/* ========================================
+   Personal Philosophy Highlight
+======================================== */
+
+.biography-content em {
+    color: var(--chocolate);
+    font-style: italic;
+
+    background-image: linear-gradient(
+        transparent 48%,
+        #E8DCC2 48%,
+        #E8DCC2 94%,
+        transparent 94%
+    );
+
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+}
+
+/* Prepare the animated highlight */
+
+.biography-content em.highlight-ready {
+    background-size: 0% 100%;
+}
+
+/* Reveal the highlight */
+
+.biography-content em.highlight-visible {
+    animation: highlight-sweep 2s ease forwards;
+}
+
+@keyframes highlight-sweep {
+    from {
+        background-size: 0% 100%;
+    }
+
+    to {
+        background-size: 100% 100%;
+    }
+}
+
+/* Accessibility: reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .biography-content em.highlight-ready,
+    .biography-content em.highlight-visible {
+        animation: none;
+        background-size: 100% 100%;
+    }
+
+}

@@ -1,0 +1,26 @@
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VS Code settings
+.vscode/
+
+# Environment variables and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Microsoft Office temporary files
+~$*
+*.laccdb
+*.ldb
+
+# Private academic and research materials
+files/academic/
+files/research/
+
+# Temporary files
+*.tmp
+*.log

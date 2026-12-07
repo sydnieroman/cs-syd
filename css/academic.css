@@ -1,0 +1,340 @@
+
+/* Academic page layout */
+
+.academic-section {
+    background-color: var(--ivory);
+    padding: 32px 0 75px;
+}
+
+.academic-intro {
+    margin-bottom: 28px;
+}
+
+.academic-intro h2 {
+    margin-bottom: 12px;
+}
+
+.academic-intro p {
+    color: var(--soft-black);
+}
+
+
+/* Assignment grid */
+
+.assignment-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 30px;
+}
+
+
+/* Assignment cards */
+
+.assignment-card {
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: flex-start;
+
+    width: 100%;
+    min-height: 225px;
+
+    padding: 35px 24px;
+
+    background-color: transparent;
+    color: var(--slate-green);
+
+    border: none;
+    border-radius: 14px;
+
+    font-family: inherit;
+    text-align: center;
+
+    cursor: pointer;
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                background-color 0.3s ease;
+}
+
+
+/* Centered assignment icons */
+
+.assignment-icon {
+    display: block;
+
+    font-size: 48px;
+    color: var(--slate-green);
+
+    margin: 0 auto 24px;
+
+    transition: color 0.3s ease;
+}
+
+
+/* Assignment card text */
+
+.assignment-card .assignment-title {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.5;
+
+    margin-bottom: 10px;
+}
+
+.assignment-card .assignment-topic {
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+
+
+
+/* Assignment card hover effects */
+
+.assignment-card:hover,
+.assignment-card:focus-visible {
+    transform: translateY(-9px) scale(1.025);
+
+    background-color: var(--light-ivory);
+
+    box-shadow:
+        0 18px 32px rgba(24, 39, 34, 0.19),
+        0 4px 12px rgba(24, 39, 34, 0.05);
+}
+
+.assignment-card:hover .assignment-icon {
+    color: var(--black-spruce);
+}
+
+
+/* Assignment pop-up */
+
+.assignment-modal {
+    position: fixed;
+    inset: 0;
+
+    width: calc(100% - 40px);
+    max-width: 600px;
+    max-height: 85vh;
+
+    margin: auto;
+    padding: 0;
+
+    background-color: var(--light-ivory);
+    color: var(--chocolate);
+
+    border: none;
+    border-radius: 14px;
+
+    overflow-y: auto;
+
+    box-shadow: 0 24px 65px rgba(0, 0, 0, 0.3);
+}
+
+.assignment-modal[open] {
+    animation: modal-appear 0.25s ease;
+}
+
+.assignment-modal::backdrop {
+    background-color: rgba(15, 25, 20, 0.75);
+    backdrop-filter: blur(4px);
+}
+
+
+/* Pop-up entrance animation */
+
+@keyframes modal-appear {
+
+    from {
+        opacity: 0;
+        transform: translateY(15px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+/* Pop-up content */
+
+.modal-content {
+    position: relative;
+    padding: 45px;
+}
+
+.modal-content .eyebrow {
+    color: var(--smoky-slate);
+    padding-right: 44px;
+}
+
+.modal-content h2 {
+    font-size: clamp(28px, 4vw, 36px);
+    margin-bottom: 14px;
+}
+
+
+
+.modal-description {
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* Close button */
+
+.modal-close {
+    position: absolute;
+
+    top: 14px;
+    right: 14px;
+
+    width: 44px;
+    height: 44px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: transparent;
+    color: var(--slate-green);
+
+    border: none;
+    border-radius: 50%;
+
+    font-size: 22px;
+    cursor: pointer;
+
+    transition: background-color 0.25s ease;
+}
+
+.modal-close:hover {
+    background-color: #E3E7E0;
+}
+
+
+/* Assignment learning outcomes */
+.modal-detail {
+    border-top: 1px solid var(--border);
+    margin-top: 24px;
+    padding-top: 20px;
+}
+.modal-detail h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--slate-green);
+    margin-bottom: 12px;
+}
+.modal-detail p {
+    color: var(--soft-black);
+    font-size: 15px;
+    line-height: 1.8;
+}
+.assignment-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+}
+.assignment-skills li {
+    background: #E3E7E0;
+    color: var(--slate-green);
+    padding: 5px 12px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+/* Keyboard accessibility */
+
+.assignment-card:focus-visible,
+.modal-close:focus-visible {
+    outline: 2px solid var(--slate-green);
+    outline-offset: 5px;
+}
+
+body.modal-open {
+    overflow: hidden;
+}
+
+
+/* Tablet layout */
+
+@media (max-width: 1024px) {
+
+    .assignment-grid {
+        gap: 20px;
+    }
+
+    .assignment-card {
+        padding: 30px 18px;
+    }
+}
+
+
+/* Mobile layout */
+
+@media (max-width: 768px) {
+
+    .academic-section {
+        padding: 25px 0 45px;
+    }
+
+    .assignment-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .assignment-card {
+        padding: 25px 15px;
+        min-height: 200px;
+    }
+
+    .assignment-icon {
+        font-size: 40px;
+    }
+
+    .assignment-card .assignment-title {
+        font-size: 16px;
+    }
+
+    .modal-content {
+        padding: 38px 25px 30px;
+    }
+}
+
+
+/* Smaller mobile screens */
+
+@media (max-width: 400px) {
+
+    .assignment-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .assignment-card {
+        min-height: 180px;
+    }
+}
+
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .assignment-modal[open] {
+        animation: none;
+    }
+
+    .assignment-card:hover,
+    .assignment-card:focus-visible {
+        transform: none;
+    }
+}
+

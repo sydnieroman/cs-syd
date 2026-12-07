@@ -1,0 +1,325 @@
+ 
+/* ========================================
+   Research & Analysis Page
+======================================== */
+
+.research-page {
+    padding-top: 32px;
+    padding-bottom: 75px;
+}
+
+
+/* ========================================
+   Research Introduction
+======================================== */
+
+.research-intro h2 {
+    color: var(--chocolate);
+    margin-bottom: 24px;
+}
+
+.research-intro p {
+    max-width: 950px;
+    color: var(--soft-black);
+    margin-bottom: 20px;
+}
+
+.research-intro p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* ========================================
+   Research Sections
+======================================== */
+
+.research-section {
+    margin-top: 50px;
+    padding-top: 45px;
+
+    border-top: 1px solid var(--border);
+}
+
+.research-section h2 {
+    color: var(--chocolate);
+    margin-bottom: 14px;
+}
+
+.research-description {
+    max-width: 850px;
+    margin-bottom: 30px;
+
+    color: var(--soft-black);
+}
+
+
+/* ========================================
+   Research Interests
+======================================== */
+
+.research-interests-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.research-interest {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 35px 25px;
+
+    text-align: center;
+}
+
+.research-interest i {
+    color: var(--midnight-blue);
+    font-size: 42px;
+
+    margin-bottom: 24px;
+}
+
+.research-interest h3 {
+    color: var(--midnight-blue);
+
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.5;
+
+    margin-bottom: 15px;
+}
+
+.research-interest p {
+    max-width: 300px;
+
+    color: var(--soft-black);
+
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   Supporting Technical Interests
+======================================== */
+
+.supporting-interests {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    max-width: 800px;
+    margin: 10px auto 0;
+}
+
+
+/* ========================================
+   Research Library
+======================================== */
+
+.research-library {
+    display: grid;
+    gap: 30px;
+
+    margin-top: 30px;
+}
+
+
+/* Placeholder until research is published */
+
+.research-empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 50px 30px;
+
+    background-color: var(--light-ivory);
+
+    border: 1px solid var(--border);
+    border-radius: 12px;
+
+    text-align: center;
+}
+
+.research-empty-state i {
+    color: var(--midnight-blue);
+
+    font-size: 42px;
+
+    margin-bottom: 24px;
+}
+
+.research-empty-state h3 {
+    color: var(--midnight-blue);
+
+    font-size: 28px;
+
+    margin-bottom: 18px;
+}
+
+.research-empty-state p {
+    max-width: 550px;
+
+    color: var(--text-muted);
+
+    font-size: 15px;
+    line-height: 1.8;
+
+    margin-bottom: 12px;
+}
+
+.research-empty-state p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* ========================================
+   Closing Navigation
+======================================== */
+
+.research-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+
+    gap: 16px;
+
+    margin-top: 40px;
+    padding-top: 30px;
+
+    border-top: 1px solid var(--border);
+}
+
+.research-actions .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+}
+
+.research-secondary-button {
+    background-color: transparent;
+
+    color: var(--slate-green);
+
+    border: 1px solid var(--slate-green);
+}
+
+.research-secondary-button:hover,
+.research-secondary-button:focus-visible {
+    background-color: var(--slate-green);
+
+    color: var(--ivory);
+}
+
+
+/* ========================================
+   Tablet Layout
+======================================== */
+
+@media (max-width: 1024px) {
+
+    .research-interests-grid {
+        gap: 15px;
+    }
+
+    .research-interest {
+        padding: 30px 15px;
+    }
+
+    .research-interest h3 {
+        font-size: 17px;
+    }
+
+}
+
+
+/* ========================================
+   Mobile Layout
+======================================== */
+
+@media (max-width: 768px) {
+
+    .research-page {
+        padding-top: 25px;
+        padding-bottom: 45px;
+    }
+
+    .research-section {
+        margin-top: 35px;
+        padding-top: 35px;
+    }
+
+    .research-description {
+        margin-bottom: 20px;
+    }
+
+    .research-interests-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .research-interest {
+        padding: 25px 20px;
+    }
+
+    .research-interest i {
+        font-size: 36px;
+        margin-bottom: 18px;
+    }
+
+    .research-interest h3 {
+        font-size: 17px;
+    }
+
+    .research-interest p {
+        max-width: 400px;
+    }
+
+    .supporting-interests {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        margin-top: 15px;
+    }
+
+    .research-empty-state {
+        padding: 35px 25px;
+    }
+
+    .research-empty-state h3 {
+        font-size: 25px;
+    }
+
+    .research-actions {
+        margin-top: 30px;
+        padding-top: 25px;
+    }
+
+}
+
+
+/* ========================================
+   Small Mobile Screens
+======================================== */
+
+@media (max-width: 400px) {
+
+    .supporting-interests {
+        grid-template-columns: 1fr;
+    }
+
+    .research-interest {
+        padding: 22px 15px;
+    }
+
+    .research-empty-state {
+        padding: 30px 20px;
+    }
+
+    .research-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+}
